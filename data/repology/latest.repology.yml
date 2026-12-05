@@ -59,6 +59,16 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_26_11
+  srcname: rgx
+  visiblename: rgx
+  version: 0.14.3
+  origversion: null
+  status: newest
+  summary: Terminal regex tester with real-time matching and multi-engine support
+  maintainers:
+    - cameo007@mintux.de
+    - kybe@kybe.xyz
 - repo: nix_unstable
   srcname: rgx
   visiblename: rgx
