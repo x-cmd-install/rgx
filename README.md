@@ -38,7 +38,7 @@ Total: **16,998** lines of code across **62** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 255 · **Forks**: 4 · **Open issues**: 25 · **Contributors**: 5
+- **Stars**: 256 · **Forks**: 4 · **Open issues**: 25 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **16,998** lines of code across **62** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 1 | 5 | 1 | 0 | 1 | 34 |
-| 90d | 2026-09-06 | 1 | 5 | 1 | 0 | 1 | 34 |
-| last180d | 2026-06-08 | 3 | 6 | 1 | 0 | 1 | 44 |
-| 360d | 2025-12-10 | 41 | 56 | 1 | 24 | 1 | 282 |
-| last720d | 2024-12-15 | 41 | 56 | 1 | 24 | 1 | 320 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 1 | 5 | 1 | 0 | 1 | 34 |
+| 90d | 2026-09-07 | 1 | 5 | 1 | 0 | 1 | 34 |
+| last180d | 2026-06-09 | 2 | 6 | 1 | 0 | 1 | 44 |
+| 360d | 2025-12-11 | 41 | 56 | 1 | 24 | 1 | 282 |
+| last720d | 2024-12-16 | 41 | 56 | 1 | 24 | 1 | 320 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for rgx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:14:23Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:45Z._
