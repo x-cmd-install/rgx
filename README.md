@@ -14,14 +14,14 @@ x install rgx
 
 ## Code insight
 
-Total: **16,998** lines of code across **62** files in the top 5 languages.
+Total: **17,037** lines of code across **62** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,045 | 468 | 1,335 | 51 |
+| Rust | 12,082 | 468 | 1,340 | 51 |
 | Json | 4,144 | 0 | 0 | 4 |
 | Python | 531 | 61 | 110 | 2 |
-| Toml | 141 | 27 | 15 | 4 |
+| Toml | 143 | 28 | 16 | 4 |
 | TypeScript | 66 | 11 | 7 | 1 |
 
 ## Source
@@ -32,28 +32,28 @@ Total: **16,998** lines of code across **62** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.14.3` (2026-10-27)
-- **Last commit**: 2026-11-05
+- **Latest**: `v0.14.4` (2026-12-13)
+- **Last commit**: 2026-12-13
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 258 · **Forks**: 5 · **Open issues**: 25 · **Contributors**: 5
+- **Stars**: 259 · **Forks**: 5 · **Open issues**: 25 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 56 · **Open PRs**: 2 · **Closed issues**: 24 · **Open issues**: 1 · **Commits**: 320
+- **Releases**: 42 · **Merged PRs**: 59 · **Open PRs**: 2 · **Closed issues**: 25 · **Open issues**: 0 · **Commits**: 324
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-14 | 1 | 5 | 2 | 0 | 1 | 34 |
-| 90d | 2026-09-14 | 1 | 5 | 2 | 0 | 1 | 34 |
-| last180d | 2026-06-16 | 2 | 6 | 2 | 0 | 1 | 38 |
-| 360d | 2025-12-18 | 41 | 56 | 2 | 24 | 1 | 282 |
-| last720d | 2024-12-23 | 41 | 56 | 2 | 24 | 1 | 320 |
+| 30d | 2026-11-14 | 1 | 2 | 2 | 1 | 0 | 4 |
+| last60d | 2026-10-15 | 2 | 8 | 2 | 1 | 0 | 38 |
+| 90d | 2026-09-15 | 2 | 8 | 2 | 1 | 0 | 38 |
+| last180d | 2026-06-17 | 3 | 9 | 2 | 1 | 0 | 42 |
+| 360d | 2025-12-19 | 42 | 59 | 2 | 25 | 0 | 286 |
+| last720d | 2024-12-24 | 42 | 59 | 2 | 25 | 0 | 324 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for rgx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:39:04Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:25:11Z._
