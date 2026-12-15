@@ -14,11 +14,11 @@ x install rgx
 
 ## Code insight
 
-Total: **17,037** lines of code across **62** files in the top 5 languages.
+Total: **17,132** lines of code across **62** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,082 | 468 | 1,340 | 51 |
+| Rust | 12,177 | 471 | 1,352 | 51 |
 | Json | 4,144 | 0 | 0 | 4 |
 | Python | 531 | 61 | 110 | 2 |
 | Toml | 143 | 28 | 16 | 4 |
@@ -33,7 +33,7 @@ Total: **17,037** lines of code across **62** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.14.4` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 17
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **17,037** lines of code across **62** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 59 · **Open PRs**: 2 · **Closed issues**: 25 · **Open issues**: 0 · **Commits**: 324
+- **Releases**: 42 · **Merged PRs**: 60 · **Open PRs**: 2 · **Closed issues**: 25 · **Open issues**: 0 · **Commits**: 326
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 2 | 2 | 1 | 0 | 4 |
-| last60d | 2026-10-15 | 2 | 8 | 2 | 1 | 0 | 38 |
-| 90d | 2026-09-15 | 2 | 8 | 2 | 1 | 0 | 38 |
-| last180d | 2026-06-17 | 3 | 9 | 2 | 1 | 0 | 42 |
-| 360d | 2025-12-19 | 42 | 59 | 2 | 25 | 0 | 286 |
-| last720d | 2024-12-24 | 42 | 59 | 2 | 25 | 0 | 324 |
+| 30d | 2026-11-15 | 1 | 3 | 2 | 1 | 0 | 6 |
+| last60d | 2026-10-16 | 2 | 9 | 2 | 1 | 0 | 40 |
+| 90d | 2026-09-16 | 2 | 9 | 2 | 1 | 0 | 40 |
+| last180d | 2026-06-18 | 3 | 10 | 2 | 1 | 0 | 44 |
+| 360d | 2025-12-20 | 42 | 60 | 2 | 25 | 0 | 288 |
+| last720d | 2024-12-25 | 42 | 60 | 2 | 25 | 0 | 326 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for rgx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:25:11Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:12:31Z._
