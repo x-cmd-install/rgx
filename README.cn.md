@@ -14,11 +14,11 @@ x install rgx
 
 ## 代码洞察
 
-合计: **17,132** 行代码（覆盖前 5 种语言、共 **62** 个文件）。
+合计: **17,260** 行代码（覆盖前 5 种语言、共 **62** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 12,177 | 471 | 1,352 | 51 |
+| Rust | 12,305 | 475 | 1,367 | 51 |
 | Json | 4,144 | 0 | 0 | 4 |
 | Python | 531 | 61 | 110 | 2 |
 | Toml | 143 | 28 | 16 | 4 |
@@ -32,50 +32,50 @@ x install rgx
 
 ## 发布
 
-- **最新版本**: `v0.14.5` (2026-12-18)
-- **最近提交**: 2026-12-18
+- **最新版本**: `v0.14.6` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 261 · **Fork**: 5 · **开放 issue**: 25 · **贡献者**: 5
+- **Star**: 261 · **Fork**: 5 · **开放 issue**: 25 · **贡献者**: 6
 
 ## 累计统计
 
-- **发布数**: 43 · **已合并 PR**: 61 · **开放 PR**: 1 · **已关闭 issue**: 25 · **开放 issue**: 0 · **提交数**: 327
+- **发布数**: 44 · **已合并 PR**: 65 · **开放 PR**: 0 · **已关闭 issue**: 25 · **开放 issue**: 0 · **提交数**: 331
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 4 | 1 | 1 | 0 | 7 |
-| last60d | 2026-10-22 | 3 | 10 | 1 | 1 | 0 | 13 |
-| 90d | 2026-09-22 | 3 | 10 | 1 | 1 | 0 | 41 |
-| last180d | 2026-06-24 | 4 | 10 | 1 | 1 | 0 | 43 |
-| 360d | 2025-12-26 | 43 | 61 | 1 | 25 | 0 | 289 |
-| last720d | 2024-12-31 | 43 | 61 | 1 | 25 | 0 | 327 |
+| 30d | 2026-11-22 | 3 | 8 | 0 | 1 | 0 | 11 |
+| last60d | 2026-10-23 | 4 | 14 | 0 | 1 | 0 | 17 |
+| 90d | 2026-09-23 | 4 | 14 | 0 | 1 | 0 | 45 |
+| last180d | 2026-06-25 | 5 | 14 | 0 | 1 | 0 | 47 |
+| 360d | 2025-12-27 | 44 | 65 | 0 | 25 | 0 | 293 |
+| last720d | 2025-01-01 | 44 | 65 | 0 | 25 | 0 | 331 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dist-manifest.json](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/dist-manifest.json) | 22.6 KiB | `other` |
-| [rgx-cli-aarch64-apple-darwin.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-aarch64-apple-darwin.tar.xz) | 1.1 MiB | `native/darwin/arm64` |
-| [rgx-cli-aarch64-apple-darwin.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-aarch64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/arm64` |
-| [rgx-cli-aarch64-unknown-linux-gnu.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-aarch64-unknown-linux-gnu.tar.xz) | 1.2 MiB | `native/linux/arm64/glibc` |
-| [rgx-cli-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
-| [rgx-cli-installer.ps1](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-installer.ps1) | 20.7 KiB | `other` |
-| [rgx-cli-installer.sh](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-installer.sh) | 51.3 KiB | `other` |
-| [rgx-cli-x86_64-apple-darwin.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-x86_64-apple-darwin.tar.xz) | 1.3 MiB | `native/darwin/x64` |
-| [rgx-cli-x86_64-apple-darwin.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-x86_64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/x64` |
-| [rgx-cli-x86_64-pc-windows-msvc.zip](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-x86_64-pc-windows-msvc.zip) | 1.9 MiB | `native/win/x64` |
-| [rgx-cli-x86_64-pc-windows-msvc.zip.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
-| [rgx-cli-x86_64-unknown-linux-gnu.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-x86_64-unknown-linux-gnu.tar.xz) | 1.4 MiB | `native/linux/x64/glibc` |
-| [rgx-cli-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
-| [rgx-cli.rb](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/rgx-cli.rb) | 2.4 KiB | `other` |
-| [sha256.sum](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/sha256.sum) | 598 B | `other` |
-| [source.tar.gz](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/source.tar.gz) | 1.9 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.5/source.tar.gz.sha256) | 81 B | `other` |
+| [dist-manifest.json](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/dist-manifest.json) | 22.3 KiB | `other` |
+| [rgx-cli-aarch64-apple-darwin.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-aarch64-apple-darwin.tar.xz) | 1.1 MiB | `native/darwin/arm64` |
+| [rgx-cli-aarch64-apple-darwin.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-aarch64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/arm64` |
+| [rgx-cli-aarch64-unknown-linux-gnu.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-aarch64-unknown-linux-gnu.tar.xz) | 1.2 MiB | `native/linux/arm64/glibc` |
+| [rgx-cli-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
+| [rgx-cli-installer.ps1](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-installer.ps1) | 20.7 KiB | `other` |
+| [rgx-cli-installer.sh](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-installer.sh) | 51.3 KiB | `other` |
+| [rgx-cli-x86_64-apple-darwin.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-x86_64-apple-darwin.tar.xz) | 1.3 MiB | `native/darwin/x64` |
+| [rgx-cli-x86_64-apple-darwin.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-x86_64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/x64` |
+| [rgx-cli-x86_64-pc-windows-msvc.zip](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-x86_64-pc-windows-msvc.zip) | 1.9 MiB | `native/win/x64` |
+| [rgx-cli-x86_64-pc-windows-msvc.zip.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
+| [rgx-cli-x86_64-unknown-linux-gnu.tar.xz](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-x86_64-unknown-linux-gnu.tar.xz) | 1.4 MiB | `native/linux/x64/glibc` |
+| [rgx-cli-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
+| [rgx-cli.rb](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/rgx-cli.rb) | 2.4 KiB | `other` |
+| [sha256.sum](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/sha256.sum) | 598 B | `other` |
+| [source.tar.gz](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/source.tar.gz) | 1.9 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/source.tar.gz.sha256) | 81 B | `other` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ rgx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:04:35Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:58:16Z._
