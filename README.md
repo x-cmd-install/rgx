@@ -48,12 +48,12 @@ Total: **17,260** lines of code across **62** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 8 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-26 | 4 | 12 | 0 | 1 | 0 | 17 |
-| 90d | 2026-09-26 | 4 | 14 | 0 | 1 | 0 | 45 |
-| last180d | 2026-06-28 | 5 | 14 | 0 | 1 | 0 | 47 |
-| 360d | 2025-12-30 | 44 | 65 | 0 | 25 | 0 | 293 |
-| last720d | 2025-01-04 | 44 | 65 | 0 | 25 | 0 | 331 |
+| 30d | 2026-11-26 | 3 | 8 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-27 | 4 | 11 | 0 | 1 | 0 | 17 |
+| 90d | 2026-09-27 | 4 | 14 | 0 | 1 | 0 | 45 |
+| last180d | 2026-06-29 | 5 | 14 | 0 | 1 | 0 | 47 |
+| 360d | 2025-12-31 | 44 | 65 | 0 | 25 | 0 | 293 |
+| last720d | 2025-01-05 | 44 | 65 | 0 | 25 | 0 | 331 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for rgx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:44:43Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:27:10Z._
