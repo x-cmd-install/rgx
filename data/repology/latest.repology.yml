@@ -26,7 +26,7 @@
   srcname: devel/rgx
   binname: rgx
   visiblename: devel/rgx
-  version: 0.14.3
+  version: 0.14.6
   origversion: null
   status: newest
   summary: Regex debugger for the terminal
@@ -51,7 +51,7 @@
   visiblename: rgx
   version: 0.14.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal regex tester with real-time matching and multi-engine support
   maintainers:
     - cameo007@mintux.de
@@ -64,7 +64,7 @@
   visiblename: rgx
   version: 0.14.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal regex tester with real-time matching and multi-engine support
   maintainers:
     - cameo007@mintux.de
@@ -74,8 +74,32 @@
   visiblename: rgx
   version: 0.14.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal regex tester with real-time matching and multi-engine support
   maintainers:
     - cameo007@mintux.de
     - kybe@kybe.xyz
+- repo: vaur
+  srcname: rgx
+  binname: rgx
+  visiblename: rgx
+  version: 0.1.0
+  origversion: 0.1.0-1
+  status: outdated
+  summary: command line regexp tester
+  maintainers:
+    - supermario@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: rgx-git
+  binname: rgx-git
+  visiblename: rgx-git
+  version: "0.3"
+  origversion: 0.3-1
+  status: rolling
+  summary: Commandline RegExp Tool
+  maintainers:
+    - kaleidox@aur
+  licenses:
+    - GPL-3.0
