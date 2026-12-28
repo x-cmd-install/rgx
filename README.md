@@ -48,12 +48,12 @@ Total: **17,260** lines of code across **62** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 8 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-28 | 3 | 11 | 0 | 1 | 0 | 12 |
-| 90d | 2026-09-28 | 4 | 14 | 0 | 1 | 0 | 45 |
-| last180d | 2026-06-30 | 5 | 14 | 0 | 1 | 0 | 47 |
-| 360d | 2026-01-01 | 44 | 65 | 0 | 25 | 0 | 293 |
-| last720d | 2025-01-06 | 44 | 65 | 0 | 25 | 0 | 331 |
+| 30d | 2026-11-28 | 3 | 8 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-29 | 3 | 11 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-29 | 4 | 14 | 0 | 1 | 0 | 45 |
+| last180d | 2026-07-01 | 5 | 14 | 0 | 1 | 0 | 47 |
+| 360d | 2026-01-02 | 44 | 65 | 0 | 25 | 0 | 293 |
+| last720d | 2025-01-07 | 44 | 65 | 0 | 25 | 0 | 331 |
 
 ## Release assets
 
@@ -77,14 +77,6 @@ Total: **17,260** lines of code across **62** files in the top 5 languages.
 | [source.tar.gz](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/source.tar.gz) | 1.9 MiB | `native/unknown` |
 | [source.tar.gz.sha256](https://github.com/brevity1swos/rgx/releases/download/v0.14.6/source.tar.gz.sha256) | 81 B | `other` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/rgx). **1** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.14.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for rgx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rgx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +86,4 @@ Install metadata for rgx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:17:54Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:12:50Z._
